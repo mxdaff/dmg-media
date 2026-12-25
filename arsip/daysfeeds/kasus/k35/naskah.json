@@ -1,0 +1,401 @@
+[
+ {
+  "id": "h1",
+  "bab": "HOOK",
+  "kick": "DEPOK · 23 DESEMBER 2026",
+  "pill": null,
+  "loc": "polda0",
+  "titles": [
+   [
+    null,
+    "DISIMPULKAN."
+   ],
+   [
+    "Ditolak",
+    "DITOLAK."
+   ],
+   [
+    "Diminta",
+    "DIMINTA<br><em>DIULANG.</em>"
+   ]
+  ],
+  "shots": [
+   [
+    null,
+    "polda0"
+   ],
+   [
+    "Ditolak",
+    "keluarga0"
+   ],
+   [
+    "Diminta",
+    "keluarga1"
+   ]
+  ],
+  "vo": "[serious] Disimpulkan. Ditolak. Diminta diulang.",
+  "sub": "Disimpulkan. Ditolak. Diminta diulang.",
+  "title": "DISIMPULKAN."
+ },
+ {
+  "id": "01",
+  "bab": "VERSUS",
+  "kick": "POLDA METRO JAYA VS KELUARGA",
+  "pill": [
+   "23 DES 2026",
+   "KESIMPULAN"
+  ],
+  "loc": "polda1",
+  "titles": [
+   [
+    null,
+    "POLISI:<br><em>BUNUH DIRI</em>"
+   ],
+   [
+    "Keluarga",
+    "KELUARGA:<br><em>MENOLAK</em>"
+   ],
+   [
+    "janggal",
+    "PALING JANGGAL<br><em>DI AKHIR</em>"
+   ]
+  ],
+  "shots": [
+   [
+    null,
+    "polda1"
+   ],
+   [
+    "Keluarga",
+    "keluarga2"
+   ],
+   [
+    "janggal",
+    "polda2"
+   ]
+  ],
+  "vo": "Polisi menyimpulkan Steven bunuh diri. Keluarga menolak, dan meminta autopsi ulang. Dan bagian paling janggal, ada di akhir.",
+  "sub": "Polisi menyimpulkan Steven bunuh diri. Keluarga menolak, dan meminta autopsi ulang. Dan bagian paling janggal, ada di akhir.",
+  "title": "POLISI:<br><em>BUNUH DIRI</em>"
+ },
+ {
+  "id": "02",
+  "bab": "KRONOLOGI",
+  "kick": "PESONA KHAYANGAN · DEPOK",
+  "pill": [
+   "RABU",
+   "23 DES"
+  ],
+  "loc": "rumah0",
+  "titles": [
+   [
+    null,
+    "RABU,<br><em>23 DESEMBER</em>"
+   ],
+   [
+    "Steven",
+    "STEVEN STEFANUS,<br><em>26 TAHUN</em>"
+   ],
+   [
+    "teras",
+    "DI TERAS<br><em>RUMAH ENJI</em>"
+   ]
+  ],
+  "shots": [
+   [
+    null,
+    "polda3"
+   ],
+   [
+    "Steven",
+    "keluarga3"
+   ],
+   [
+    "teras",
+    "rumah0"
+   ]
+  ],
+  "vo": "Rabu, dua puluh tiga Desember, Polda Metro Jaya mengumumkan kesimpulan kematian Steven Stefanus, dua puluh enam tahun, yang tewas di teras rumah Enji Baskoro, Depok.",
+  "sub": "Rabu, 23 Desember, Polda Metro Jaya mengumumkan kesimpulan kematian Steven Stefanus, 26 tahun, yang tewas di teras rumah Enji Baskoro, Depok.",
+  "title": "RABU,<br><em>23 DESEMBER</em>"
+ },
+ {
+  "id": "03",
+  "bab": "VERSI POLISI",
+  "kick": "DASAR KESIMPULAN · MENURUT POLISI",
+  "pill": [
+   "PUSLABFOR",
+   "RS POLRI"
+  ],
+  "loc": "lab0",
+  "titles": [
+   [
+    null,
+    "25 SAKSI,<br><em>CCTV</em>"
+   ],
+   [
+    "DNA",
+    "DNA DARAH<br><em>COCOK STEVEN</em>"
+   ],
+   [
+    "surat",
+    "\"SURAT UNTUK<br><em>KELUARGA\"</em>"
+   ]
+  ],
+  "shots": [
+   [
+    null,
+    "lab0"
+   ],
+   [
+    "DNA",
+    "lab1"
+   ],
+   [
+    "surat",
+    "lab2"
+   ]
+  ],
+  "vo": "Menurut polisi, dasarnya dua puluh lima saksi, CCTV, uji balistik, dan DNA darah di senjata yang cocok dengan Steven. Juga catatan surat untuk keluarga, di ponselnya.",
+  "sub": "Menurut polisi, dasarnya 25 saksi, CCTV, uji balistik, dan DNA darah di senjata yang cocok dengan Steven. Juga catatan \"surat untuk keluarga\", di ponselnya.",
+  "title": "25 SAKSI,<br><em>CCTV</em>"
+ },
+ {
+  "id": "04",
+  "bab": "SENJATA",
+  "kick": "GLOCK 26 · MILIK ENJI",
+  "pill": [
+   "CHAT SEJAK",
+   "13 DES"
+  ],
+  "loc": "rumah1",
+  "titles": [
+   [
+    null,
+    "PISTOL<br><em>MILIK ENJI</em>"
+   ],
+   [
+    "cicilan",
+    "DIBELI<br><em>DENGAN CICILAN</em>"
+   ],
+   [
+    "tersangka",
+    "ENJI: TERSANGKA<br><em>PERKARA SENJATA</em>"
+   ]
+  ],
+  "shots": [
+   [
+    null,
+    "rumah1"
+   ],
+   [
+    "cicilan",
+    "rumah2"
+   ],
+   [
+    "tersangka",
+    "polda4"
+   ]
+  ],
+  "vo": "Pistolnya Glock dua puluh enam milik Enji. Menurut polisi, Steven sedang membelinya dengan cicilan. Enji tetap tersangka perkara senjata, dan ditahan.",
+  "sub": "Pistolnya Glock 26 milik Enji. Menurut polisi, Steven sedang membelinya dengan cicilan. Enji tetap tersangka perkara senjata, dan ditahan.",
+  "title": "PISTOL<br><em>MILIK ENJI</em>"
+ },
+ {
+  "id": "05",
+  "bab": "DUA VERSI",
+  "kick": "MEMAR DI WAJAH",
+  "pill": [
+   "KELUARGA",
+   "VS FORENSIK"
+  ],
+  "loc": "keluarga4",
+  "titles": [
+   [
+    null,
+    "KATA KELUARGA:<br><em>MEMAR, BENGKAK</em>"
+   ],
+   [
+    "Dokter",
+    "KATA FORENSIK:<br><em>PATAH TULANG</em>"
+   ],
+   [
+    "gigi",
+    "GIGI & RAHANG<br><em>TAK CEDERA</em>"
+   ]
+  ],
+  "shots": [
+   [
+    null,
+    "keluarga4"
+   ],
+   [
+    "Dokter",
+    "lab3"
+   ],
+   [
+    "gigi",
+    "lab4"
+   ]
+  ],
+  "vo": "Keluarga menyebut wajah Steven memar dan bengkak. Dokter forensik RS Polri: memar di kelopak mata akibat patah tulang dasar tengkorak, dan gigi serta rahang tak cedera.",
+  "sub": "Keluarga menyebut wajah Steven memar dan bengkak. Dokter forensik RS Polri: memar di kelopak mata akibat patah tulang dasar tengkorak, dan gigi serta rahang tak cedera.",
+  "title": "KATA KELUARGA:<br><em>MEMAR, BENGKAK</em>"
+ },
+ {
+  "id": "06",
+  "bab": "PERMINTAAN",
+  "kick": "AUTOPSI ULANG",
+  "pill": [
+   "DIAJUKAN",
+   "22 DES"
+  ],
+  "loc": "polda5",
+  "titles": [
+   [
+    null,
+    "AUTOPSI ULANG<br><em>DIAJUKAN</em>"
+   ],
+   [
+    "Kapolda",
+    "KAPOLDA:<br><em>DIBAHAS DENGAN AHLI</em>"
+   ],
+   [
+    "Kompolnas",
+    "KOMPOLNAS:<br><em>SERAHKAN DULU HASILNYA</em>"
+   ]
+  ],
+  "shots": [
+   [
+    null,
+    "polda5"
+   ],
+   [
+    "Kapolda",
+    "polda6"
+   ],
+   [
+    "Kompolnas",
+    "kompolnas0"
+   ]
+  ],
+  "vo": "Autopsi ulang diajukan sehari sebelumnya. Kapolda: dibahas dengan ahli. Kompolnas: dinilai setelah semua hasil awal diserahkan ke keluarga.",
+  "sub": "Autopsi ulang diajukan sehari sebelumnya. Kapolda: dibahas dengan ahli. Kompolnas: dinilai setelah semua hasil awal diserahkan ke keluarga.",
+  "title": "AUTOPSI ULANG<br><em>DIAJUKAN</em>"
+ },
+ {
+  "id": "07",
+  "bab": "EDUKASI",
+  "kick": "EDUKASI HUKUM · KUHAP",
+  "pill": [
+   "AUTOPSI",
+   "SIAPA MEMUTUSKAN?"
+  ],
+  "loc": "pasal0",
+  "titles": [
+   [
+    null,
+    "AUTOPSI<br><em>DIMINTA PENYIDIK</em>"
+   ],
+   [
+    "diberi",
+    "KELUARGA<br><em>HANYA DIBERI TAHU</em>"
+   ],
+   [
+    "ulang",
+    "AUTOPSI ULANG:<br><em>BELUM DIATUR JELAS</em>"
+   ]
+  ],
+  "shots": [
+   [
+    null,
+    "pasal0"
+   ],
+   [
+    "diberi",
+    "pasal1"
+   ],
+   [
+    "ulang",
+    "pasal2"
+   ]
+  ],
+  "vo": "Menurut KUHAP, autopsi perkara pidana diminta oleh penyidik. Keluarga hanya diberi tahu. Dan autopsi ulang, menurut kajian hukum, belum diatur jelas.",
+  "sub": "Menurut KUHAP, autopsi perkara pidana diminta oleh penyidik. Keluarga hanya diberi tahu. Dan autopsi ulang, menurut kajian hukum, belum diatur jelas.",
+  "title": "AUTOPSI<br><em>DIMINTA PENYIDIK</em>"
+ },
+ {
+  "id": "08",
+  "bab": "PALING JANGGAL",
+  "kick": "YANG BELUM TERJAWAB",
+  "pill": [
+   "HARI KE-8",
+   "BELUM DIMAKAMKAN"
+  ],
+  "loc": "polda7",
+  "titles": [
+   [
+    null,
+    "KESIMPULAN<br><em>SUDAH DIUMUMKAN</em>"
+   ],
+   [
+    "resmi",
+    "HASIL RESMI<br><em>BELUM DITERIMA</em>"
+   ],
+   [
+    "dimakamkan",
+    "STEVEN<br><em>BELUM DIMAKAMKAN</em>"
+   ],
+   [
+    "anak",
+    "ANAK PERTAMA<br><em>AWAL JANUARI</em>"
+   ]
+  ],
+  "shots": [
+   [
+    null,
+    "polda7"
+   ],
+   [
+    "dimakamkan",
+    "keluarga5"
+   ],
+   [
+    "anak",
+    "keluarga6"
+   ]
+  ],
+  "vo": "Yang paling janggal: kesimpulan sudah diumumkan, tapi menurut kuasa hukum, keluarga belum menerima hasil resmi autopsi. Steven belum dimakamkan. Dan istrinya menanti anak pertama, awal Januari.",
+  "sub": "Yang paling janggal: kesimpulan sudah diumumkan, tapi menurut kuasa hukum, keluarga belum menerima hasil resmi autopsi. Steven belum dimakamkan. Dan istrinya menanti anak pertama, awal Januari.",
+  "title": "KESIMPULAN<br><em>SUDAH DIUMUMKAN</em>"
+ },
+ {
+  "id": "09",
+  "bab": "PENUTUP",
+  "kick": "IN MEMORIAM",
+  "pill": [
+   "STEVEN STEFANUS",
+   "26 TAHUN"
+  ],
+  "loc": "poll",
+  "titles": [
+   [
+    null,
+    "UNTUK<br><em>STEVEN</em>"
+   ],
+   [
+    "Ketik",
+    "PERLU<br><em>ATAU CUKUP?</em>"
+   ]
+  ],
+  "shots": [
+   [
+    null,
+    "poll"
+   ]
+  ],
+  "vo": "Untuk Steven. Autopsi ulang perlu dilakukan, atau hasil polisi sudah cukup? Ketik PERLU atau CUKUP, lalu kirim ke teman yang mengikuti kasus ini.",
+  "sub": "Untuk Steven. Autopsi ulang perlu dilakukan, atau hasil polisi sudah cukup? Ketik PERLU atau CUKUP, lalu kirim ke teman yang mengikuti kasus ini.",
+  "title": "UNTUK<br><em>STEVEN</em>"
+ }
+]
