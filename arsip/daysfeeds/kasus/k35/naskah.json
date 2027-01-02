@@ -2,9 +2,9 @@
  {
   "id": "h1",
   "bab": "HOOK",
-  "kick": "DEPOK · DESEMBER 2026",
+  "kick": "KASUS STEVEN STEFANUS",
   "pill": null,
-  "loc": "polda0",
+  "loc": "polda8",
   "titles": [
    [
     null,
@@ -15,27 +15,43 @@
     "DIMAKAMKAN."
    ],
    [
-    "diragukan",
-    "MASIH<br><em>DIRAGUKAN.</em>"
+    "Digali",
+    "DIGALI<br><em>LAGI?</em>"
    ]
   ],
   "shots": [
    [
     null,
-    "polda0"
+    "polda8"
    ],
    [
     "Dimakamkan",
     "makam0"
    ],
    [
-    "diragukan",
-    "keluarga0"
+    "Digali",
+    "makam1"
    ]
   ],
-  "vo": "[serious] Disimpulkan. Dimakamkan. Tapi masih diragukan.",
-  "sub": "Disimpulkan. Dimakamkan. Tapi masih diragukan.",
-  "title": "DISIMPULKAN."
+  "vo": "[serious] Disimpulkan. Dimakamkan. Digali lagi?",
+  "sub": "Disimpulkan. Dimakamkan. Digali lagi?",
+  "title": "DISIMPULKAN.",
+  "media": [
+   {
+    "slot": "panel",
+    "type": "img",
+    "src": "media/h1_panel.jpg",
+    "kredit": "Wikipedia",
+    "ket": "KAPOLDA METRO JAYA DADANG HARTANTO",
+    "fokus": "50% 18%",
+    "w": 1080,
+    "h": 1200,
+    "top": 420,
+    "mulai": -0.2,
+    "full": true,
+    "url": "https://upload.wikimedia.org/wikipedia/id/7/74/Dadang_Hartanto.jpg"
+   }
+  ]
  },
  {
   "id": "01",
@@ -45,15 +61,15 @@
    "23 DES 2026",
    "KESIMPULAN"
   ],
-  "loc": "polda1",
+  "loc": "polda9",
   "titles": [
    [
     null,
-    "POLISI:<br><em>DUGAAN BUNUH DIRI</em>"
+    "POLISI: DIDUGA<br><em>AKHIRI HIDUP</em>"
    ],
    [
-    "Ayahnya",
-    "AYAHNYA: \"1.000 PERSEN<br><em>TIDAK MUNGKIN\"</em>"
+    "menolak",
+    "KELUARGA<br><em>MENOLAK</em>"
    ],
    [
     "janggal",
@@ -63,10 +79,10 @@
   "shots": [
    [
     null,
-    "polda1"
+    "polda9"
    ],
    [
-    "Ayahnya",
+    "menolak",
     "keluarga1"
    ],
    [
@@ -74,9 +90,9 @@
     "polda3"
    ]
   ],
-  "vo": "Polisi menyimpulkan, Steven diduga bunuh diri. Ayahnya bilang, seribu persen tidak mungkin. Dan yang paling janggal, ada di akhir.",
-  "sub": "Polisi menyimpulkan, Steven diduga bunuh diri. Ayahnya bilang, 1.000 persen tidak mungkin. Dan yang paling janggal, ada di akhir.",
-  "title": "POLISI:<br><em>DUGAAN BUNUH DIRI</em>"
+  "vo": "Polisi menyimpulkan, Steven diduga mengakhiri hidupnya sendiri. Keluarga menolak, dan meminta makamnya dibongkar. Dan bagian paling janggal, ada di akhir.",
+  "sub": "Polisi menyimpulkan, Steven diduga mengakhiri hidupnya sendiri. Keluarga menolak, dan meminta makamnya dibongkar. Dan bagian paling janggal, ada di akhir.",
+  "title": "POLISI: DIDUGA<br><em>AKHIRI HIDUP</em>"
  },
  {
   "id": "02",
@@ -90,220 +106,214 @@
   "titles": [
    [
     null,
-    "KAMIS MALAM,<br><em>17 DESEMBER</em>"
-   ],
-   [
-    "Steven",
     "STEVEN STEFANUS,<br><em>26 TAHUN</em>"
    ],
    [
-    "tersangka",
-    "ENJI TERSANGKA<br><em>PERKARA SENJATA</em>"
+    "Kamis",
+    "KAMIS MALAM,<br><em>17 DESEMBER</em>"
+   ],
+   [
+    "Glock",
+    "GLOCK 26<br><em>MILIK ENJI</em>"
    ]
   ],
   "shots": [
    [
     null,
+    "keluarga0"
+   ],
+   [
+    "Kamis",
     "rumah2"
    ],
    [
-    "Steven",
-    "rumah0"
-   ],
-   [
-    "tersangka",
-    "rumah3"
+    "Glock",
+    "rumah5"
    ]
   ],
-  "vo": "Kamis malam, tujuh belas Desember, Steven Stefanus, dua puluh enam tahun, tewas tertembak di teras rumah Enji Baskoro, Depok. Enji kini tersangka, tapi hanya perkara senjata.",
-  "sub": "Kamis malam, 17 Desember, Steven Stefanus, 26 tahun, tewas tertembak di teras rumah Enji Baskoro, Depok. Enji kini tersangka, tapi hanya perkara senjata.",
-  "title": "KAMIS MALAM,<br><em>17 DESEMBER</em>"
+  "vo": "Steven Stefanus, dua puluh enam tahun, tewas tertembak di rumah Enji Baskoro, Depok, Kamis malam, tujuh belas Desember. Senjatanya, Glock dua puluh enam, menurut polisi milik Enji, dan ilegal.",
+  "sub": "Steven Stefanus, 26 tahun, tewas tertembak di rumah Enji Baskoro, Depok, Kamis malam, 17 Desember. Senjatanya, Glock 26, menurut polisi milik Enji, dan ilegal.",
+  "title": "STEVEN STEFANUS,<br><em>26 TAHUN</em>"
  },
  {
   "id": "03",
-  "bab": "VERSI POLISI",
+  "bab": "KESIMPULAN",
   "kick": "POLDA METRO JAYA",
   "pill": [
    "RABU",
    "23 DES"
   ],
-  "loc": "polda4",
+  "loc": "polda8",
   "titles": [
    [
     null,
-    "RABU,<br><em>23 DESEMBER</em>"
+    "23 DESEMBER,<br><em>DIUMUMKAN</em>"
    ],
    [
-    "dugaan",
-    "DUGAAN KUAT:<br><em>TINDAKAN SENDIRI</em>"
+    "saksi",
+    "25 SAKSI,<br><em>6 AHLI</em>"
    ],
    [
-    "Dasarnya",
-    "EMPAT DASAR<br><em>MENURUT POLISI</em>"
+    "jejak",
+    "DAN JEJAK<br><em>DIGITAL</em>"
    ]
   ],
   "shots": [
    [
     null,
-    "polda4"
+    "polda8"
    ],
    [
-    "dugaan",
-    "polda5"
+    "saksi",
+    "polda10"
    ],
    [
-    "Dasarnya",
-    "lab0"
+    "jejak",
+    "surat0"
    ]
   ],
-  "vo": "Rabu, dua puluh tiga Desember, Polda Metro Jaya menyimpulkan: dugaan kuat, luka tembak itu dari tindakan Steven sendiri. Dasarnya saksi, autopsi, forensik, dan bukti digital.",
-  "sub": "Rabu, 23 Desember, Polda Metro Jaya menyimpulkan: dugaan kuat, luka tembak itu dari tindakan Steven sendiri. Dasarnya saksi, autopsi, forensik, dan bukti digital.",
-  "title": "RABU,<br><em>23 DESEMBER</em>"
+  "vo": "Dua puluh tiga Desember, Polda Metro Jaya mengumumkan, Steven diduga bunuh diri. Dasarnya, dua puluh lima saksi, enam ahli, hasil autopsi, dan jejak digital di ponselnya.",
+  "sub": "23 Desember, Polda Metro Jaya mengumumkan, Steven diduga bunuh diri. Dasarnya, 25 saksi, 6 ahli, hasil autopsi, dan jejak digital di ponselnya.",
+  "title": "23 DESEMBER,<br><em>DIUMUMKAN</em>"
  },
  {
   "id": "04",
-  "bab": "BUKTI",
-  "kick": "MENURUT POLISI",
+  "bab": "DUA VERSI",
+  "kick": "CATATAN DI PONSEL",
   "pill": [
-   "LABFOR",
-   "FORENSIK DIGITAL"
+   "30 DES",
+   "MENURUT IBUNYA"
   ],
-  "loc": "lab1",
+  "loc": "surat1",
   "titles": [
    [
     null,
-    "RESIDU<br><em>DI TANGAN KANAN</em>"
+    "\"SURAT UNTUK<br><em>KELUARGA\"</em>"
    ],
    [
-    "surat",
-    "SURAT DI PONSEL,<br><em>PUKUL 20.47</em>"
-   ],
-   [
-    "riwayat",
-    "RIWAYAT<br><em>PENCARIAN</em>"
+    "Ibunya",
+    "IBUNYA:<br><em>BUKAN GAYA STEVEN</em>"
    ]
   ],
   "shots": [
    [
     null,
-    "lab1"
+    "surat1"
    ],
    [
-    "surat",
-    "lab2"
-   ],
-   [
-    "riwayat",
-    "lab3"
+    "Ibunya",
+    "keluarga2"
    ]
   ],
-  "vo": "Menurut polisi, ada residu di tangan kanan Steven, surat untuk keluarga di ponselnya pukul delapan lewat empat puluh tujuh malam, dan riwayat pencarian di ponsel itu.",
-  "sub": "Menurut polisi, ada residu di tangan kanan Steven, surat untuk keluarga di ponselnya pukul 20.47 malam, dan riwayat pencarian di ponsel itu.",
-  "title": "RESIDU<br><em>DI TANGAN KANAN</em>"
+  "vo": "Salah satunya, catatan berjudul Surat untuk Keluarga, di ponsel Steven. Ibunya meragukan: itu bukan gaya bahasa Steven.",
+  "sub": "Salah satunya, catatan berjudul \"Surat untuk Keluarga\", di ponsel Steven. Ibunya meragukan: itu bukan gaya bahasa Steven.",
+  "title": "\"SURAT UNTUK<br><em>KELUARGA\"</em>"
  },
  {
   "id": "05",
-  "bab": "DUA VERSI",
-  "kick": "KELUARGA STEVEN",
+  "bab": "KELUARGA",
+  "kick": "MENURUT KUASA HUKUM KELUARGA",
   "pill": [
-   "MENURUT",
-   "KELUARGA"
+   "21 DES",
+   "AUTOPSI ULANG"
   ],
-  "loc": "keluarga2",
+  "loc": "keluarga3",
   "titles": [
    [
     null,
-    "KELUARGA<br><em>MEMBANTAH</em>"
+    "DIMINTA SEJAK<br><em>21 DESEMBER</em>"
    ],
    [
-    "memar",
-    "KATA KELUARGA:<br><em>MEMAR DI WAJAH</em>"
+    "kepastian",
+    "TANPA<br><em>KEPASTIAN</em>"
    ],
    [
-    "prematur",
-    "KUASA HUKUM:<br><em>\"PREMATUR\"</em>"
+    "dimakamkan",
+    "DIMAKAMKAN<br><em>26 DESEMBER</em>"
    ]
   ],
   "shots": [
    [
     null,
-    "keluarga2"
-   ],
-   [
-    "memar",
     "keluarga3"
    ],
    [
-    "prematur",
-    "keluarga4"
+    "dimakamkan",
+    "makam2"
    ]
   ],
-  "vo": "Keluarga membantah. Menurut mereka, ada memar di wajah Steven, dan surat itu mereka ragukan. Kuasa hukum menilai, kesimpulan ini prematur.",
-  "sub": "Keluarga membantah. Menurut mereka, ada memar di wajah Steven, dan surat itu mereka ragukan. Kuasa hukum menilai, kesimpulan ini prematur.",
-  "title": "KELUARGA<br><em>MEMBANTAH</em>"
+  "vo": "Menurut kuasa hukum keluarga, autopsi ulang sudah diminta sejak dua puluh satu Desember, tanpa kepastian. Steven dimakamkan dua puluh enam Desember, di Cikupa.",
+  "sub": "Menurut kuasa hukum keluarga, autopsi ulang sudah diminta sejak 21 Desember, tanpa kepastian. Steven dimakamkan 26 Desember, di Cikupa.",
+  "title": "DIMINTA SEJAK<br><em>21 DESEMBER</em>"
  },
  {
   "id": "06",
-  "bab": "EKSHUMASI",
-  "kick": "CIKUPA · TANGERANG",
+  "bab": "VERSI POLDA",
+  "kick": "KABID HUMAS POLDA METRO JAYA",
   "pill": [
-   "26 DES",
-   "DIMAKAMKAN"
+   "BANTAHAN",
+   "VERSI POLDA"
   ],
-  "loc": "keluarga5",
+  "loc": "polda11",
   "titles": [
    [
     null,
-    "AUTOPSI ULANG<br><em>DIMINTA 21 DES</em>"
+    "POLDA<br><em>MEMBANTAH</em>"
    ],
    [
-    "Lima",
-    "LIMA HARI KEMUDIAN,<br><em>DIMAKAMKAN</em>"
+    "menemui",
+    "KAPOLDA TEMUI<br><em>KELUARGA</em>"
    ],
    [
-    "ekshumasi",
-    "KELUARGA AJUKAN<br><em>EKSHUMASI</em>"
+    "mengakomodasi",
+    "SIAP<br><em>MENGAKOMODASI</em>"
    ]
   ],
   "shots": [
    [
     null,
-    "keluarga5"
+    "polda11"
    ],
    [
-    "Lima",
-    "makam1"
-   ],
-   [
-    "ekshumasi",
-    "makam2"
+    "mengakomodasi",
+    "polda6"
    ]
   ],
-  "vo": "Autopsi ulang sudah diminta sejak dua puluh satu Desember. Lima hari kemudian, Steven dimakamkan di Cikupa, Tangerang. Keluarga mengajukan ekshumasi, dengan dokter forensik Universitas Indonesia.",
-  "sub": "Autopsi ulang sudah diminta sejak 21 Desember. Lima hari kemudian, Steven dimakamkan di Cikupa, Tangerang. Keluarga mengajukan ekshumasi, dengan dokter forensik Universitas Indonesia.",
-  "title": "AUTOPSI ULANG<br><em>DIMINTA 21 DES</em>"
+  "vo": "Polda membantah tak merespons. Kapolda disebut sudah menemui keluarga dua puluh tiga Desember, dan siap mengakomodasi.",
+  "sub": "Polda membantah tak merespons. Kapolda disebut sudah menemui keluarga 23 Desember, dan siap mengakomodasi.",
+  "title": "POLDA<br><em>MEMBANTAH</em>",
+  "media": [
+   {
+    "slot": "tokoh",
+    "type": "img",
+    "src": "media/06_tokoh.jpg",
+    "kredit": "Wikipedia",
+    "fokus": "50% 20%",
+    "url": "https://upload.wikimedia.org/wikipedia/id/7/74/Dadang_Hartanto.jpg"
+   }
+  ]
  },
  {
   "id": "07",
   "bab": "EDUKASI",
-  "kick": "EDUKASI HUKUM",
+  "kick": "EDUKASI HUKUM · EKSHUMASI",
   "pill": [
-   "SARAN DPR",
-   "GELAR PERKARA"
+   "EKSHUMASI",
+   "IZIN PENYIDIK"
   ],
   "loc": "pasal0",
   "titles": [
    [
     null,
-    "GELAR PERKARA<br><em>KHUSUS</em>"
+    "EKSHUMASI:<br><em>MAKAM DIGALI</em>"
    ],
    [
-    "Komisi",
-    "SARAN<br><em>KOMISI III DPR</em>"
+    "seizin",
+    "HARUS SEIZIN<br><em>PENYIDIK</em>"
    ],
    [
-    "menguji",
-    "MENGUJI<br><em>BUKTI PENYIDIK</em>"
+    "Brigadir",
+    "PERNAH DI KASUS<br><em>BRIGADIR J</em>"
    ]
   ],
   "shots": [
@@ -312,58 +322,58 @@
     "pasal0"
    ],
    [
-    "Komisi",
+    "seizin",
     "pasal1"
    ],
    [
-    "menguji",
+    "Brigadir",
     "pasal2"
    ]
   ],
-  "vo": "Jalan lain: gelar perkara khusus, saran anggota Komisi Tiga DPR. Forum ini menguji bukti penyidik, di depan pengawas internal, eksternal, dan keluarga.",
-  "sub": "Jalan lain: gelar perkara khusus, saran anggota Komisi III DPR. Forum ini menguji bukti penyidik, di depan pengawas internal, eksternal, dan keluarga.",
-  "title": "GELAR PERKARA<br><em>KHUSUS</em>"
+  "vo": "Jalan satu-satunya: ekshumasi, makam digali untuk autopsi ulang, seizin penyidik. Pernah terjadi di kasus Brigadir J, Juli dua ribu dua puluh dua, atas permintaan keluarga.",
+  "sub": "Jalan satu-satunya: ekshumasi, makam digali untuk autopsi ulang, seizin penyidik. Pernah terjadi di kasus Brigadir J, Juli 2022, atas permintaan keluarga.",
+  "title": "EKSHUMASI:<br><em>MAKAM DIGALI</em>"
  },
  {
   "id": "08",
   "bab": "PALING JANGGAL",
   "kick": "YANG BELUM TERJAWAB",
   "pill": [
-   "AKHIR 2026",
-   "BELUM TERJAWAB"
+   "21 → 23 DES",
+   "2 HARI"
   ],
-  "loc": "keluarga1",
+  "loc": "polda7",
   "titles": [
    [
     null,
-    "PERTANYAAN<br><em>AYAHNYA</em>"
+    "DIMINTA 2 HARI<br><em>SEBELUM KESIMPULAN</em>"
    ],
    [
-    "kenapa",
-    "\"KENAPA LARINYA<br><em>KE RUMAH TEMAN?\"</em>"
+    "FKUI",
+    "DOKTER FORENSIK<br><em>FKUI</em>"
    ],
    [
-    "tanggal",
-    "TANGGAL EKSHUMASI<br><em>BELUM ADA</em>"
+    "jadwal",
+    "JADWAL GALI<br><em>BELUM ADA</em>"
    ]
   ],
   "shots": [
    [
     null,
-    "keluarga1"
+    "polda7"
    ],
    [
-    "kenapa",
-    "rumah1"
-   ],
-   [
-    "tanggal",
+    "FKUI",
     "makam3"
+   ],
+   [
+    "jadwal",
+    "makam4"
    ]
   ],
-  "vo": "Paling janggal, pertanyaan ayahnya: kalau mau bunuh diri, kenapa larinya ke rumah teman? Sampai akhir tahun, belum terjawab, dan tanggal ekshumasi belum ditetapkan.",
-  "sub": "Paling janggal, pertanyaan ayahnya: kalau mau bunuh diri, kenapa larinya ke rumah teman? Sampai akhir tahun, belum terjawab, dan tanggal ekshumasi belum ditetapkan.",
-  "title": "PERTANYAAN<br><em>AYAHNYA</em>"
+  "vo": "Yang paling janggal: autopsi ulang diminta dua hari sebelum kesimpulan diumumkan. Kini keluarga menunjuk dokter forensik FKUI. Tapi jadwal penggalian makam, sampai berita terakhir, belum diumumkan.",
+  "sub": "Yang paling janggal: autopsi ulang diminta 2 hari sebelum kesimpulan diumumkan. Kini keluarga menunjuk dokter forensik FKUI. Tapi jadwal penggalian makam, sampai berita terakhir, belum diumumkan.",
+  "title": "DIMINTA 2 HARI<br><em>SEBELUM KESIMPULAN</em>"
  },
  {
   "id": "09",
@@ -381,7 +391,7 @@
    ],
    [
     "Ketik",
-    "TERIMA<br><em>ATAU UJI?</em>"
+    "GALI<br><em>ATAU CUKUP?</em>"
    ]
   ],
   "shots": [
@@ -390,8 +400,8 @@
     "poll"
    ]
   ],
-  "vo": "Untuk Steven. Kesimpulan polisi ini, terima, atau uji lewat autopsi ulang? Ketik TERIMA atau UJI, lalu kirim ke teman yang mengikuti kasus ini.",
-  "sub": "Untuk Steven. Kesimpulan polisi ini, terima, atau uji lewat autopsi ulang? Ketik TERIMA atau UJI, lalu kirim ke teman yang mengikuti kasus ini.",
+  "vo": "Untuk Steven. Makamnya perlu digali, atau cukup kesimpulan polisi? Ketik GALI atau CUKUP, lalu kirim ke teman yang mengikuti kasus ini.",
+  "sub": "Untuk Steven. Makamnya perlu digali, atau cukup kesimpulan polisi? Ketik GALI atau CUKUP, lalu kirim ke teman yang mengikuti kasus ini.",
   "title": "UNTUK<br><em>STEVEN</em>"
  }
 ]
